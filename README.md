@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![CVPR 2026 Findings](https://img.shields.io/badge/CVPR%20Findings-2026-blue.svg)](https://cvpr.thecvf.com/)
+[![CVPR 2026 Findings](https://img.shields.io/badge/CVPR%20Findings-2026-blue.svg)](https://openaccess.thecvf.com/content/CVPR2026F/html/Shoby_Overthinking_Causes_Hallucination_Tracing_Confounder_Propagation_in_Vision_Language_Models_CVPRF_2026_paper.html)
 [![Paper](https://img.shields.io/badge/Paper-arXiv-red.svg)](https://arxiv.org/pdf/2603.07619)
 [![Project Page](https://img.shields.io/badge/Project-Page-green.svg)](https://overthinking-cvpr26.github.io/Overthinking-VLMs-CVPR26.github.io/)
 
@@ -218,10 +218,13 @@ The model type is inferred automatically from the model path.
 If you find this work useful, please cite our paper:
 
 ```bibtex
-@inproceedings{overthinking2026cvpr,
-  title     = {Overthinking Causes Hallucination: Tracing Confounder Propagation in Vision Language Models},
-  booktitle = {Findings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
-  year      = {2026},
+@InProceedings{Shoby_2026_CVPR,
+    author    = {Shoby, Abin and Huy, Ta Duc and Nguyen, Tuan Dung and Ho, Minh Khoi and Chen, Qi and van den Hengel, Anton and Le Nguyen, Phi and Verjans, Johan W. and Phan, Vu Minh Hieu},
+    title     = {Overthinking Causes Hallucination: Tracing Confounder Propagation in Vision Language Models},
+    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Findings},
+    month     = {June},
+    year      = {2026},
+    pages     = {9185-9194}
 }
 ```
 
